@@ -1,0 +1,5 @@
+# Schlüssel gehören nie in dieses Repository
+*.pem
+*.jks
+*.keystore
+keystore.properties
